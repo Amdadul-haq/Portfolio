@@ -1,0 +1,70 @@
+import type { Project } from '~~/types/project'
+
+export const projects: Project[] = [
+  {
+    slug: 'saas-analytics-dashboard',
+    title: 'SaaS Analytics Dashboard',
+    summary: 'Real-time analytics dashboard with role-based access and KPI visualization.',
+    description: 'A multi-tenant analytics dashboard for SaaS teams to monitor growth, retention, and revenue in real time.',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
+    tags: ['Nuxt', 'Vue', 'TypeScript', 'Tailwind'],
+    role: 'Lead Frontend Engineer',
+    year: '2025',
+    problem: 'Teams lacked a unified, fast, and intuitive interface to track core business metrics.',
+    solution: 'Built a responsive dashboard with modular widgets, reusable charts, and secure auth-aware navigation.',
+    results: ['42% faster reporting workflow', '35% better feature adoption', '99.9% uptime in production'],
+    techStack: ['Nuxt 4', 'Vue 3', 'TypeScript', 'Tailwind CSS', 'Nitro API'],
+    liveUrl: 'https://example.com',
+    repoUrl: 'https://github.com/example/analytics-dashboard',
+    featured: true
+  },
+  {
+    slug: 'global-ecommerce-platform',
+    title: 'Global E-Commerce Platform',
+    summary: 'Headless storefront optimized for conversion and international growth.',
+    description: 'A modern e-commerce platform with dynamic product pages, checkout optimization, and localization support.',
+    image: 'https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1200&q=80',
+    tags: ['Nuxt', 'Headless CMS', 'Payments'],
+    role: 'Full-Stack Developer',
+    year: '2024',
+    problem: 'Legacy storefront had poor performance and low mobile conversion rates.',
+    solution: 'Implemented SSR-first architecture, optimized image delivery, and cleaner checkout UX.',
+    results: ['+29% mobile conversion', '-48% page load time', 'Expanded to 8 regions'],
+    techStack: ['Nuxt 4', 'Vue 3', 'Tailwind CSS', 'Stripe', 'Node.js'],
+    liveUrl: 'https://example.com',
+    repoUrl: 'https://github.com/example/ecommerce-platform',
+    featured: true
+  },
+  {
+    slug: 'hr-automation-suite',
+    title: 'HR Automation Suite',
+    summary: 'Workflow automation for recruitment, onboarding, and employee lifecycle.',
+    description: 'An internal platform that automates recruitment pipelines and onboarding checklists across departments.',
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80',
+    tags: ['Workflow', 'Automation', 'API'],
+    role: 'Product Engineer',
+    year: '2023',
+    problem: 'Manual HR processes caused delays, duplicated tasks, and poor cross-team visibility.',
+    solution: 'Introduced event-driven workflows, centralized approvals, and status dashboards for HR stakeholders.',
+    results: ['60% less manual processing', '2x faster onboarding', 'Improved compliance tracking'],
+    techStack: ['Nuxt', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'REST API'],
+    liveUrl: 'https://example.com',
+    repoUrl: 'https://github.com/example/hr-automation'
+  },
+  {
+    slug: 'ai-content-studio',
+    title: 'AI Content Studio',
+    summary: 'AI-assisted writing and media workflow for marketing teams.',
+    description: 'A collaborative studio that combines prompt templates, editorial workflows, and publishing integration.',
+    image: 'https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80',
+    tags: ['AI', 'Content', 'Collaboration'],
+    role: 'Frontend Architect',
+    year: '2025',
+    problem: 'Marketing teams struggled to scale quality content production while maintaining consistency.',
+    solution: 'Designed reusable content blocks, role-based review flows, and template-driven generation.',
+    results: ['3x faster first drafts', 'Consistent brand tone', 'Centralized publishing pipeline'],
+    techStack: ['Nuxt 4', 'Vue 3', 'TypeScript', 'Tailwind CSS', 'OpenAI API'],
+    liveUrl: 'https://example.com',
+    repoUrl: 'https://github.com/example/ai-content-studio'
+  }
+]
